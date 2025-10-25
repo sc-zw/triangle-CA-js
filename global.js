@@ -1,0 +1,25 @@
+let canvas = document.getElementById("canvas");
+let pen = canvas.getContext("2d");
+let text_height = 30;
+pen.font  = text_height.toString()  + "px Courier New";
+let global_rows = 30;
+let global_cols = 31;
+canvas.style.top = "50px";
+// canvas.style.left = "45px";
+let target_col = 0;
+let target_row = 0;
+let A = "O|";
+let delay = 10;
+let pixel_height = canvas.height / global_rows;
+let pixel_width = canvas.width / global_cols;
+let neighbors = 3;
+let span = Math.floor(neighbors / 2);
+let cells = new Array(global_rows * global_cols).fill(0);
+let states = 2;
+let mountain_mode = false;
+let filter_length = Math.pow(states, neighbors);
+let filter = new Array(filter_length).fill(0);
+let color = ["#FF0000", "#00FF00", "#0000FF", "#FFFFFF"];
+let color_choices = 4;
+let color_choice = [3,3];
+
